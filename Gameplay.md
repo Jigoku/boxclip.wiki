@@ -1,8 +1,8 @@
 ## Playing the game
 
-Collect gems to score points.
-Destroy crates to obtain more gems.
-Attack enemies by jumping on them.
+* Collect gems to score points.
+* Destroy crates to obtain more gems.
+* Attack enemies by jumping on them.
 
 ## Pickups
 * Heart = Life up
