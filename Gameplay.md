@@ -3,10 +3,11 @@
 * Collect gems to score points.
 * Destroy crates to obtain more gems.
 * Attack enemies by jumping on them.
+* Reach the goal signpost to complete the level
 
 ## Pickups
 * Heart = Life up
-* Magnet = pulls pickups towards you
+* Magnet = Attracts pickups towards you
 * Shield = Protects you for 1 hit
 
 ## Tricks
