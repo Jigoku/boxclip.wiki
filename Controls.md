@@ -1,3 +1,5 @@
+Some controls may be undocumented, refer to `binds.lua` to find any additional keybinds. 
+
 ## Game controls
 | key | action |
 |---|---|
