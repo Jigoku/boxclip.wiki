@@ -18,7 +18,7 @@ Some controls may be undocumented, refer to `binds.lua` to find any additional k
 ## Editor Controls
 | key | action |
 |---|---|
-| z | zoom camera |
+| ctrl + mousewheel | camera scale |
 | h | show help |
 | m | toggle minimap |
 | f1 | toggle editing |
