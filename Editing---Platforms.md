@@ -6,7 +6,7 @@
 4. You can reposition platforms with the keypad arrows whilst the mouse is over the platform
 5. Optionally, hover over a platform and press C or V to copy/paste the same platform multiple times
 
-![screenshot_20160904_132246](https://cloud.githubusercontent.com/assets/1535179/18230966/df9d5a3a-72a2-11e6-9e52-a306baa4f59a.png)
+![2016-10-27_121149](https://cloud.githubusercontent.com/assets/1535179/19765192/00054c18-9c3f-11e6-8c79-3f52b7b3140f.png)
 
-![screenshot_20160904_132252](https://cloud.githubusercontent.com/assets/1535179/18230967/dfa2d564-72a2-11e6-90b3-5143407d5ec5.png)
+![2016-10-27_121153](https://cloud.githubusercontent.com/assets/1535179/19765196/01fda128-9c3f-11e6-9fb9-9a98b9e2c7c4.png)
 
