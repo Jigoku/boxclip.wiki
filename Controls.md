@@ -1,4 +1,4 @@
-Some controls may be undocumented, refer to `src/binds.lua` and `src/game/editor.lua` to find any additional keybinds. 
+Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/editorbinds.lua` to find any additional keybinds. 
 
 ## Game controls
 | key | action |
