@@ -8,4 +8,4 @@ Channel : #boxclip
 
 Warning: This game/engine is still in a very early alpha state and many things may be missing, broken, or changed any time soon!
 
-![1](screenshots/2018-08-12_153022.jpg)
+[1](screenshots/2018-08-12_153022.jpg)
