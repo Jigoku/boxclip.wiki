@@ -7,6 +7,7 @@ Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/edit
 | d | right |
 | space | jump |
 | p | pause |
+| s + space | drop |
 
 ## Misc Controls
 | key | action | 
