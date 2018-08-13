@@ -28,7 +28,7 @@ Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/edit
 | del | remove entity | 
 | c | copy entity | 
 | v | paste entity | 
-| r | set entity direction | 
+| r + scroll | set entity direction | 
 | e | toggle entity selection menu |
 | g | toggle guide/snap lines | 
 | , | toggle co-ordinates | 
@@ -43,7 +43,7 @@ Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/edit
 | s | camera down |
 | a | camera left |
 | d | camera right |
-| [ | decrease entity movedist / angle |
-| ] | increase entity movedist / angle |
+| [ | decrease entity attribute |
+| ] | increase entity attribute |
 | left mouse | place entity | 
 | right mouse | remove entity |
