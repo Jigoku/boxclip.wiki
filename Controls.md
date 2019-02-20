@@ -19,31 +19,28 @@ Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/edit
 ## Editor Controls
 | key | action |
 |---|---|
-| ctrl + mousewheel | camera scale |
-| h | show help |
-| m | toggle minimap |
-| f1 | toggle editing |
-| kp+ / kp- | cycle entity type |
-| mouse wheel | cycle entity type |
-| del | remove entity | 
-| c | copy entity | 
-| v | paste entity | 
-| r + scroll | set entity direction | 
-| e | toggle entity selection menu |
-| g | toggle guide/snap lines | 
-| , | toggle co-ordinates | 
-| . | toggle id |
-| f12 | save map |
-| t | cycle world themes |
-| kp8 | move entity up |
-| kp2 | move entity down |
-| kp4 | move entity left |
-| kp6 | move entity right |
-| w | camera up |
-| s | camera down |
-| a | camera left |
-| d | camera right |
-| [ | decrease entity attribute |
-| ] | increase entity attribute |
-| left mouse | place entity | 
-| right mouse | remove entity |
+| f1 | toggle editmode|
+| lctrl + scroll | set camera zoom level|
+| w, a, s, d | move|
+| left mouse | place entity|
+| right mouse | remove entity|
+| mouse wheel | scroll entity type|
+| r + scroll | rotate entity|
+| kp8, kp4, kp2, kp6 | adjust entity position|
+| x | reset camera|
+| . | toggle entity coordinate information|
+| [ | increase entity move distance / angle|
+| ] | decrease entity move distance / angle|
+| y + scroll | change entity texture|
+| =, - | set world music|
+| t | set the world theme|
+| c | copy entity to clipboard|
+| v | paste entity from clipboard|
+| f3 | save the map|
+| g | toggle grid|
+| m | toggle minimap|
+| h | help menu|
+| f12 | take a screenshot|
+| f11 | open local data directory|
+| escape | exit to title|
+| ` | toggle console|
