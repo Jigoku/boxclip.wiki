@@ -6,6 +6,7 @@ Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/edit
 | a | left |
 | d | right |
 | space | jump |
+| w | slide |
 | p | pause |
 | s + space | drop |
 
