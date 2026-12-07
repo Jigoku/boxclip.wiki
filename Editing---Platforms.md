@@ -2,7 +2,7 @@
 
 1. In the editor (see [[Map Editor]]), choose **platform** with the mouse wheel, or from the Platforms tab of the entity browser (`E`).
 2. Hold the left button and drag out the platform's size.
-3. Move it by dragging, or nudge it with the numpad (`8` `4` `2` `6`) while the pointer is over it.
+3. Move it by dragging, or nudge it with the numpad (`8` `4` `2` `6`) while the pointer is over it. Its top left corner snaps to the grid (`N` turns snapping off).
 4. `C` and `V` copy and paste it, to place the same platform again.
 
 ## Kinds of platform
