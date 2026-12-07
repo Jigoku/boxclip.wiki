@@ -19,7 +19,6 @@
 A **solid** platform blocks from every side. A **one-way** platform is drawn behind, in a darker colour: the player stands on it from above, jumps through it from below, and drops through it with down + jump.
 
 - Hover over a platform and press `B` to switch it between solid and one-way. New platforms are then placed the same way, and the panel at the bottom left says which ("solid" or "one-way").
-- Press `B` with nothing under the pointer to change only how new platforms are placed.
 - Moving and swinging platforms are always one-way.
 
 ## Its look
