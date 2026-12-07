@@ -13,7 +13,7 @@ On the title screen choose **Edit Map** to open a map, or **New Map** to start f
 - **Right click** (or `Del`) removes what's under the pointer. **Left drag** moves it, and the numpad nudges it a grid step.
 - `C` / `V` copy and paste. `Ctrl`+`Z` undoes, `Ctrl`+`Shift`+`Z` redoes.
 
-Hover over something to change it: `R` + wheel rotates, `F` flips, `[` / `]` change how far it travels, swings or how fast it goes, and `Y` + wheel picks its texture. See [[Editing - Platforms]] for platforms, slopes and holes.
+Hover over something to change it: `R` + wheel rotates, `F` flips, `B` makes a platform solid or one-way, `[` / `]` change how far it travels, swings or how fast it goes, and `Y` + wheel picks its texture. See [[Editing - Platforms]] for platforms, slopes and holes.
 
 ## Every map needs
 
@@ -25,7 +25,7 @@ A **doorway** leads to another map: hover over it and use `Y` + wheel to choose 
 
 ## The map's settings
 
-`F2` opens the map settings: title and description (shown on the level's splash screen), theme (the colours of platforms and sky), background, weather (snow, rain or wisps), music, and colours of your own. `T` and `-` / `=` also step through themes and music directly.
+`F2` opens the map settings: title and description (shown on the level's splash screen), theme (the colours of platforms and sky), background, weather (snow, rain or wisps), music, and colours of your own. `T` and `-` / `=` also step through themes and music directly, and `L` hides or shows the background while you edit.
 
 ## Play testing
 

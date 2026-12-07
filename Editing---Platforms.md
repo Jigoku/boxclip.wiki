@@ -9,11 +9,18 @@
 
 | Kind | What it does |
 |---|---|
-| `platform` | solid from every side |
-| `platform_b` | one-way: drawn behind, stood on from above, jumped through from below |
-| `platform_x` / `platform_y` | moves left and right, or up and down; `[` / `]` set how far |
-| `platform_s` | swings from a chain; `[` / `]` set the swing |
-| `platform_f` / `platform_fb` | falls: sinks while stood on and floats back (solid, or one-way) |
+| `platform` | stays put; solid or one-way (see below) |
+| `platform_x` / `platform_y` | moves left and right, or up and down; `[` / `]` set how far. Always one-way |
+| `platform_s` | swings from a chain; `[` / `]` set the swing. Always one-way |
+| `platform_f` | falls: sinks while stood on and floats back; solid or one-way |
+
+## Solid or one-way
+
+A **solid** platform blocks from every side. A **one-way** platform is drawn behind, in a darker colour: the player stands on it from above, jumps through it from below, and drops through it with down + jump.
+
+- Hover over a platform and press `B` to switch it between solid and one-way. New platforms are then placed the same way, and the panel at the bottom left says which ("solid" or "one-way").
+- Press `B` with nothing under the pointer to change only how new platforms are placed.
+- Moving and swinging platforms are always one-way.
 
 ## Its look
 
@@ -34,6 +41,6 @@ The top edges of the shape are what the player walks on. Keep slopes under about
 
 ## Holes
 
-A **hole** cuts through solid platforms, for windows, tunnels and archways. Drag it out like a platform; `Q` shapes it the same way. Holes cut only solid platforms, not one-way ones behind them.
+A **hole** cuts through solid platforms, for windows, tunnels and archways. Drag it out like a platform; `Q` shapes it the same way. Holes cut only solid platforms, not one-way ones behind them: switching a platform to one-way with `B` fills its holes in.
 
 ![Shaping a slope](https://raw.githubusercontent.com/Jigoku/boxclip/master/screenshots/2.jpg)

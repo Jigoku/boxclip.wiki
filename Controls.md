@@ -57,6 +57,7 @@ Choose the gamepad to use in **Options > Input** on the title screen.
 | Nudge it a grid step | `Num 8` `4` `2` `6` |
 | Rotate | `R` + wheel (props: hold `Shift` for fine turns) |
 | Flip | `F` |
+| Platform solid / one-way (behind) | `B` |
 | Less / more travel, swing or speed | `[` / `]` |
 | Texture, or where a doorway leads | `Y` + wheel |
 | Platform surface (0: none) | `U` + wheel |
@@ -73,7 +74,7 @@ Choose the gamepad to use in **Options > Input** on the title screen.
 | Next theme | `T` |
 | Previous / next music | `-` / `=` |
 | Grid size | `G` |
-| Background on / off | `B` |
+| Background on / off | `L` |
 | Minimap on / off | `M` |
 
 ### General
