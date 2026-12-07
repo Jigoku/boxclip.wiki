@@ -1,1 +1,8 @@
-![2018-08-12_223408](https://user-images.githubusercontent.com/1535179/44006676-0a93b1d4-9e80-11e8-97a2-8428f02b2ae9.png)
+**[[Home]]**
+
+- [[Controls]]
+- [[Gameplay]]
+- [[Map Editor]]
+- [[Editing - Platforms]]
+
+[![Shaping a slope in the editor](https://raw.githubusercontent.com/Jigoku/boxclip/master/screenshots/2.jpg)](https://raw.githubusercontent.com/Jigoku/boxclip/master/screenshots/2.jpg)

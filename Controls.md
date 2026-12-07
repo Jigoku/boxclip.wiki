@@ -1,47 +1,87 @@
-Some controls may be undocumented, refer to `src/binds.lua` and `src/editor/editorbinds.lua` to find any additional keybinds. 
+The editor's own help (`H`) always lists its current keys. The bindings are in `src/binds.lua` and `src/editor/editbinds.lua`.
 
-## Game controls
-| key | action |
-|---|---|
-| a | left |
-| d | right |
-| space | jump |
-| w | slide |
-| p | pause |
-| s + space | drop |
+## Playing
 
-## Misc Controls
-| key | action | 
-|---|---|
-| ` | toggle console / debug mode | 
-| f5 | toggle fullscreen |
-| esc | quit |
+| Action | Keyboard | Gamepad |
+|---|---|---|
+| Move | `A` / `D` | D-pad |
+| Look up / down (standing still) | `W` / `S` | D-pad |
+| Jump | `Space` | `A` |
+| Drop through a one-way platform | `S` + `Space` | Down + `A` |
+| Slide | `Left Shift` | `X` |
+| Enter a doorway | `W` | Up |
+| Break free of a claw | tap `Space` quickly | tap `A` quickly |
+| Pause | `P` | |
 
-## Editor Controls
-| key | action |
+Choose the gamepad to use in **Options > Input** on the title screen.
+
+## Everywhere
+
+| Action | Key |
 |---|---|
-| f1 | toggle editmode|
-| lctrl + scroll | set camera zoom level|
-| w, a, s, d | move|
-| left mouse | place entity|
-| right mouse | remove entity|
-| mouse wheel | scroll entity type|
-| r + scroll | rotate entity|
-| kp8, kp4, kp2, kp6 | adjust entity position|
-| x | reset camera|
-| . | toggle entity coordinate information|
-| [ | increase entity move distance / angle|
-| ] | decrease entity move distance / angle|
-| y + scroll | change entity texture|
-| =, - | set world music|
-| t | set the world theme|
-| c | copy entity to clipboard|
-| v | paste entity from clipboard|
-| f3 | save the map|
-| g | toggle grid|
-| m | toggle minimap|
-| h | help menu|
-| f12 | take a screenshot|
-| f11 | open local data directory|
-| escape | exit to title|
-| ` | toggle console|
+| Back to the title | `Esc` |
+| Fullscreen | `F5` (also in **Options > Graphics**) |
+| Mute | `F8` (volume in **Options > Sound**) |
+| Screenshot | `F12` |
+| Open the save folder | `F11` |
+| Console | `` ` `` |
+
+**Options > Graphics** also sets VSync (off, on or adaptive) and an FPS limit. Settings are kept in `game.cfg` in the save folder.
+
+## Editor
+
+### Camera
+
+| Action | Key |
+|---|---|
+| Move | `W` `A` `S` `D` |
+| Move faster | hold `Shift` |
+| Zoom | `Ctrl` + wheel |
+| Back to the spawn | `X` |
+
+### Placing
+
+| Action | Key |
+|---|---|
+| Place; drag out platforms, holes and decals | left click |
+| Choose what to place | wheel, or `Num -` / `Num +` |
+| Browse everything to place | `E` |
+| Remove what's under the pointer | right click, or `Del` |
+| Copy / paste | `C` / `V` |
+
+### Under the pointer
+
+| Action | Key |
+|---|---|
+| Move it | left drag |
+| Nudge it a grid step | `Num 8` `4` `2` `6` |
+| Rotate | `R` + wheel (props: hold `Shift` for fine turns) |
+| Flip | `F` |
+| Less / more travel, swing or speed | `[` / `]` |
+| Texture, or where a doorway leads | `Y` + wheel |
+| Platform surface (0: none) | `U` + wheel |
+| Send it to the back | middle click |
+| Shape a platform or hole | `Q`, then drag its points |
+| Show its position | `.` |
+
+### Map
+
+| Action | Key |
+|---|---|
+| Map settings: title, description, theme, background, weather, music, colours | `F2` |
+| Save, asking for a name | `F3` |
+| Next theme | `T` |
+| Previous / next music | `-` / `=` |
+| Grid size | `G` |
+| Background on / off | `B` |
+| Minimap on / off | `M` |
+
+### General
+
+| Action | Key |
+|---|---|
+| Undo / redo | `Ctrl` + `Z` / `Ctrl` + `Shift` + `Z` |
+| Play test / edit | `F1` |
+| Pause moving things | `P` |
+| Help | `H` |
+| Back to the title | `Esc` |

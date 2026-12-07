@@ -1,13 +1,39 @@
-## How to place platform entities
+## Placing a platform
 
-1. Start the editor, and press f1 to enable editing. 
-2. Use the mousewheel to select the 'platform' entity
-3. Hold down LMB and drag to place a platform
-4. You can reposition platforms with the keypad arrows whilst the mouse is over the platform
-5. Optionally, hover over a platform and press C or V to copy/paste the same platform multiple times
+1. In the editor (see [[Map Editor]]), choose **platform** with the mouse wheel, or from the Platforms tab of the entity browser (`E`).
+2. Hold the left button and drag out the platform's size.
+3. Move it by dragging, or nudge it with the numpad (`8` `4` `2` `6`) while the pointer is over it.
+4. `C` and `V` copy and paste it, to place the same platform again.
 
-![2016-10-27_121149](https://cloud.githubusercontent.com/assets/1535179/19765192/00054c18-9c3f-11e6-8c79-3f52b7b3140f.png)
+## Kinds of platform
 
-![2016-10-27_121153](https://cloud.githubusercontent.com/assets/1535179/19765196/01fda128-9c3f-11e6-9fb9-9a98b9e2c7c4.png)
+| Kind | What it does |
+|---|---|
+| `platform` | solid from every side |
+| `platform_b` | one-way: drawn behind, stood on from above, jumped through from below |
+| `platform_x` / `platform_y` | moves left and right, or up and down; `[` / `]` set how far |
+| `platform_s` | swings from a chain; `[` / `]` set the swing |
+| `platform_f` / `platform_fb` | falls: sinks while stood on and floats back (solid, or one-way) |
 
-![2016-10-27_121200](https://cloud.githubusercontent.com/assets/1535179/19765210/0d6ac13a-9c3f-11e6-8c16-a4d9dce3076b.png)
+## Its look
+
+Hover over a platform and:
+
+- `Y` + wheel picks its texture;
+- `U` + wheel picks its surface, the grass, rock or other crust along its top (0 for none).
+
+## Slopes and other shapes
+
+Any platform can be reshaped into hills, ramps, arches and other outlines:
+
+1. Hover over the platform and press `Q`. Its outline appears as points.
+2. Drag a point to move it. Click on the outline to add a point, right click a point to remove it. `[` and `]` respace the points (40px apart by default).
+3. Press `Q` again when done.
+
+The top edges of the shape are what the player walks on. Keep slopes under about 50 degrees, or they act as walls.
+
+## Holes
+
+A **hole** cuts through solid platforms, for windows, tunnels and archways. Drag it out like a platform; `Q` shapes it the same way. Holes cut only solid platforms, not one-way ones behind them.
+
+![Shaping a slope](https://raw.githubusercontent.com/Jigoku/boxclip/master/screenshots/2.jpg)
